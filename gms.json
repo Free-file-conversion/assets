@@ -297,6 +297,14 @@
     "path": "/lows/index.html"
   },
   {
+    "name": "Motocross Hero",
+    "path": "/motocrosshero/index.html"
+  },
+  {
+    "name": "Moto X3M",
+    "path": "/assets/motox3m.html"
+  },
+  {
     "name": "No Internet Dino",
     "path": "/assets/nointernetdino.html"
   },
